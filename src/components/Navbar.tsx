@@ -87,15 +87,15 @@ export const Navbar: React.FC = () => {
               onClick={() => setActiveTab(role === 'professional' ? 'professional_portal' : role === 'admin' ? 'admin_portal' : 'dashboard')}
               className="flex items-center gap-2.5 group text-left focus:outline-none"
             >
-              <div className="w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-br from-health-500 to-health-700 text-white rounded-xl sm:rounded-2xl flex items-center justify-center shadow-md group-hover:scale-105 transition">
-                <HeartPulse className="w-6 h-6 sm:w-7 sm:h-7" />
+              <div className="w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-br from-teal-600 to-emerald-700 text-white rounded-xl sm:rounded-2xl flex items-center justify-center shadow-md group-hover:scale-105 transition">
+                <HeartPulse className="w-6 h-6 sm:w-7 sm:h-7 text-white" />
               </div>
               <div>
                 <div className="flex items-center gap-1.5">
                   <span className="font-extrabold text-xl sm:text-2xl text-slate-900 tracking-tight">
-                    Rural<span className="text-health-600">Care</span>
+                    Rural<span className="text-teal-600">Care</span>
                   </span>
-                  <span className="hidden sm:inline-block text-[10px] uppercase font-bold bg-health-100 text-health-800 px-1.5 py-0.5 rounded">
+                  <span className="hidden sm:inline-block text-[10px] uppercase font-bold bg-teal-100 text-teal-800 px-1.5 py-0.5 rounded">
                     Digital Health
                   </span>
                 </div>
@@ -393,7 +393,7 @@ export const Navbar: React.FC = () => {
                 }}
                 className="flex items-center gap-2 p-1.5 sm:px-3 sm:py-1.5 rounded-xl bg-slate-100 hover:bg-slate-200 border border-slate-200 transition"
               >
-                <div className="w-7 h-7 sm:w-8 sm:h-8 rounded-lg bg-health-600 text-white flex items-center justify-center font-bold text-xs">
+                <div className="w-7 h-7 sm:w-8 sm:h-8 rounded-lg bg-teal-700 text-white flex items-center justify-center font-bold text-xs">
                   {role === 'patient' ? 'RG' : role === 'professional' ? 'Dr' : 'AD'}
                 </div>
                 <div className="text-left hidden md:block">
@@ -412,7 +412,7 @@ export const Navbar: React.FC = () => {
                     <div className="text-sm font-bold text-slate-900">
                       {role === 'patient' ? user?.name : role === 'professional' ? 'Dr. Anita Sharma' : 'Health Administrator'}
                     </div>
-                    <div className="text-xs text-health-700 font-medium capitalize">Role: {role}</div>
+                    <div className="text-xs text-teal-700 font-medium capitalize">Role: {role}</div>
                   </div>
 
                   <div className="px-3 py-1.5 text-[11px] font-bold text-slate-600 uppercase tracking-wider">
@@ -422,7 +422,7 @@ export const Navbar: React.FC = () => {
                   <button
                     onClick={() => handleRoleChange('patient')}
                     className={`w-full text-left px-4 py-2 text-xs flex items-center gap-2.5 ${
-                      role === 'patient' ? 'bg-health-50 text-health-800 font-bold' : 'text-slate-700 hover:bg-slate-50'
+                      role === 'patient' ? 'bg-teal-50 text-teal-900 font-bold' : 'text-slate-700 hover:bg-slate-50'
                     }`}
                   >
                     <User className="w-4 h-4 text-emerald-600" />
@@ -432,7 +432,7 @@ export const Navbar: React.FC = () => {
                   <button
                     onClick={() => handleRoleChange('professional')}
                     className={`w-full text-left px-4 py-2 text-xs flex items-center gap-2.5 ${
-                      role === 'professional' ? 'bg-health-50 text-health-800 font-bold' : 'text-slate-700 hover:bg-slate-50'
+                      role === 'professional' ? 'bg-teal-50 text-teal-900 font-bold' : 'text-slate-700 hover:bg-slate-50'
                     }`}
                   >
                     <Stethoscope className="w-4 h-4 text-blue-600" />
@@ -442,7 +442,7 @@ export const Navbar: React.FC = () => {
                   <button
                     onClick={() => handleRoleChange('admin')}
                     className={`w-full text-left px-4 py-2 text-xs flex items-center gap-2.5 ${
-                      role === 'admin' ? 'bg-health-50 text-health-800 font-bold' : 'text-slate-700 hover:bg-slate-50'
+                      role === 'admin' ? 'bg-teal-50 text-teal-900 font-bold' : 'text-slate-700 hover:bg-slate-50'
                     }`}
                   >
                     <Shield className="w-4 h-4 text-purple-600" />
@@ -467,7 +467,7 @@ export const Navbar: React.FC = () => {
             {/* Red High-Visibility Emergency SOS Button */}
             <button
               onClick={() => setEmergencyModalOpen(true)}
-              className="bg-emergency-600 hover:bg-emergency-700 active:bg-emergency-800 text-white px-3 sm:px-4 py-1.5 sm:py-2 rounded-xl text-xs sm:text-sm font-black flex items-center gap-1.5 shadow-md hover:shadow-lg transition emergency-pulse"
+              className="bg-red-600 hover:bg-red-700 active:bg-red-800 text-white px-3 sm:px-4 py-1.5 sm:py-2 rounded-xl text-xs sm:text-sm font-black flex items-center gap-1.5 shadow-md hover:shadow-lg transition emergency-pulse"
               title="Instant 108 Ambulance Call & Family Emergency SOS"
             >
               <AlertTriangle className="w-4 h-4" />

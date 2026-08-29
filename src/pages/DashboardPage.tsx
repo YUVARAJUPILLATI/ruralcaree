@@ -96,15 +96,15 @@ export const DashboardPage: React.FC = () => {
       title: t('emergencyHelp'),
       desc: '1-Touch 108 Ambulance Call & SOS',
       icon: AlertTriangle,
-      color: 'bg-emergency-600 text-white emergency-pulse',
-      border: 'border-emergency-300',
+      color: 'bg-red-600 text-white',
+      border: 'border-red-200',
     },
   ];
 
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8 animate-fade-in">
       {/* Dashboard Greeting Header */}
-      <div className="bg-gradient-to-r from-health-600 via-health-700 to-emerald-700 rounded-3xl p-6 sm:p-8 text-white shadow-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+      <div className="bg-gradient-to-r from-teal-700 via-teal-800 to-emerald-800 rounded-3xl p-6 sm:p-8 text-white shadow-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
         <div className="space-y-2">
           <div className="inline-flex items-center gap-2 bg-white/20 px-3.5 py-1 rounded-full text-xs font-bold text-white backdrop-blur-sm">
             <MapPin className="w-3.5 h-3.5" />
@@ -115,7 +115,7 @@ export const DashboardPage: React.FC = () => {
           <h1 className="text-2xl sm:text-4xl font-black tracking-tight">
             {getGreeting()}, {user?.name || 'Ramesh Goud'}!
           </h1>
-          <p className="text-xs sm:text-sm text-health-100 max-w-xl">
+          <p className="text-xs sm:text-sm text-teal-100 max-w-xl">
             Welcome to your digital health dashboard. Manage your daily medicines, view doctor appointments, or ask questions in your language.
           </p>
         </div>
@@ -123,17 +123,17 @@ export const DashboardPage: React.FC = () => {
         <div className="flex flex-wrap gap-3 w-full md:w-auto">
           <button
             onClick={() => setActiveTab('ai_assistant')}
-            className="flex-1 md:flex-initial px-5 py-3 bg-white text-health-800 hover:bg-slate-50 rounded-2xl font-black text-xs sm:text-sm shadow-md transition flex items-center justify-center gap-2"
+            className="flex-1 md:flex-initial px-5 py-3.5 bg-white text-teal-950 hover:bg-slate-100 rounded-2xl font-black text-xs sm:text-sm shadow-lg hover:shadow-xl transition flex items-center justify-center gap-2 border-2 border-white/80"
           >
-            <Sparkles className="w-4 h-4 text-health-600" />
-            <span>Ask Health Assistant</span>
+            <Sparkles className="w-5 h-5 text-emerald-600 animate-pulse" />
+            <span className="text-teal-950 font-black">{t('askAssistant')}</span>
           </button>
           <button
             onClick={() => setEmergencyModalOpen(true)}
-            className="flex-1 md:flex-initial px-5 py-3 bg-emergency-600 hover:bg-emergency-700 text-white rounded-2xl font-black text-xs sm:text-sm shadow-md transition flex items-center justify-center gap-2"
+            className="flex-1 md:flex-initial px-5 py-3.5 bg-red-600 hover:bg-red-700 text-white rounded-2xl font-black text-xs sm:text-sm shadow-lg transition flex items-center justify-center gap-2 border-2 border-red-500"
           >
-            <AlertTriangle className="w-4 h-4" />
-            <span>Emergency (108)</span>
+            <AlertTriangle className="w-5 h-5 text-white" />
+            <span>{t('emergencyHelp')}</span>
           </button>
         </div>
       </div>
